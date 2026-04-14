@@ -1,0 +1,24 @@
+MANUAL DE USUARIO
+SAURIA ofrece una interfaz de usuario relativamente sencilla de usar pero, aquí le daremos un pequeño manual para usted:
+
+La página se compone de 5 ventanas distintas, la primera como un inicio le dará una introducción general del propósito de SAURIA y los temas también generales que giran en torno a lo que pretende compartir.
+
+La página NO pedirá ningún tipo de información personal ni de contacto y su propósito es el de meramente divisar información con e fin de compartirla y aprenderla, por ello; no es necesariamente interactiva.
+
+Por esto, la única forma de navegación entre ventanas es el un menú (ubicado en la parte izquierda en el inicio y en la parte superior en el reto de páginas) que contiene botones que, en efecto, serán un acceso al resto de las ventanas que componen las páginas.
+
+En teoría, es relativamente fácil de usar y no requiere mayores conocimientos en ningún tipo de área.
+
+INICIO-
+
+La página principal (de inicio) no es más que una pequeña introducción muy general al propósito de la página y de lo que se supone es su contenido a fin de ofrecer un pequeño contexto.
+
+Esta es la única que posee diferencias visibles con el resto de página a un nivel estructural reflejado mayormente en el manual técnico.
+
+PÉRMICO, CRETACICO, JURÁSICO, TRIÁSICO:
+
+Como páginas secundarias, cuentan con una visual similar, aunque sus contenidos son independientes de cada una.
+
+La primera contiene información del periodo nombrado junto a uno que otro dato adjunto del propio lo mismo pasa con las demás páginas. Por ello, se dice que son similares sino iguales.
+
+Es importante recordar que esta web está destinada únicamente a fines informativos, elaborada por estudiantes que bien no son versados en el desarrollo de portales y por tanto

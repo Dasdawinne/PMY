@@ -1,0 +1,42 @@
+MANUAL TÉCNICO
+La página está dividida en cinco diferentes archivos HTML, uno para el index y los demás ara e resto de ramas.
+Una de las pocas cosas que difieren es el CSS adjunto; es diferente solo para el index, ya que es el único frame con diferencias en el diseño como puede ser el menú y en general, la disposición de la interfaz, cabe mencionar que comparten un mismo archivo JS.
+
+-Contenido de head: 
+Stylesheet para estilos, script para funciones.
+Se establece el título del frame, ícono de
+-index.html
+La primera sección está repleta de ajustes generales; el conexo con su CSS correspondiente, el establecimiento del ícono, el conexo con el archivo JS que contendrá las funciones de todos los frames.
+-id "icbar"
+Exclusiva del index, esta id se aplica a un div de HTML, cuyo propósito se reduce a determinar la posición de la barra, permitiendo que así que se desvanezca pasados ciertos pixeles abajo.
+Esto mismo puede ser ligeramente frustrante para el usuario...
+Esta sección va ligada con la función 'chup', en la segunda función declarada en el archivo fun.js, donde, como se ha dicho anteriormente, se almacenan las funciones generales de toda la página.
+Asimismo, contiene el logo representativo de la página, un título y una muy breve descripción que apenas se puede describir como un eslogan o algo minimamente parecido.
+-id "INGEN":
+Id aplicada a un párrafo, su uso en css radica en especificaciones generales para todos los párrafos en este frame, como bien son los colores de la fuente, color redondeado del fondo y el tamaño de fuente, que son distintos en las otras zonas de la página como en los títulos y descripción, donde hay una que otra diferencia considerable.
+
+id "perid":
+Esta id, también aplicada a un div, contiene los botones necesarios para moverse en la pagina, con sus respectivas a href.
+
+Clase "mc":
+Es un contenedor que delimita la zona de pantalla do0nde se visualizarán  todos los componentes de la página, excluyendo la barra de menú y el apartado contenedor de ícono/título.
+
+Frame: perma.html, jura.html, tria.html, creta.html:
+
+Comparten un mismo css (general.css) y estructura en HTML, por o que son similares en casi todo, exceptuando la información que se muestra y la disposición de los botones, ya que cambian según el frame en que se encuentre.
+Primero se establece el ícono, nombre del frame en cuestión en los <head>, se le enlaza con su css (general.css) y el script (fun.js).
+Sin embargo, la barra de menú es distinta a la del index, por lo que está ordenada ligeramente distinta y dista de utilizar la función de desvanecimiento que sí usa el index.
+
+id "bar":
+En css y HTML, es un calco de "icbar", para conservar las similitudes y ahorrar tiempo. El cambio más grande es la adhision de una tabla que contendrá los botones en lugar de un contenedor normal, esto debido a que los botones mismos se rehusaron a subir.
+Clase "per":
+Aplicada a la tabla antes mencionada, establece el tamaño, fondo, elimina los bordes, posición, anchura, alineación del texto (no lo hay, pero por alguna razón se aplica a los botones).
+Cada columna tiene una sola fila, con un solo botón en cada celda.
+distintas imágenes, sin embargo, son absolutamente ambiguas y solo contienen una redirección: la asignación de imágenes se encuentra únicamente en las clases que se les asignan;
+Clase periodos0: Selecciona la imagen del botón como la que señala la página perm.
+Clase periodos1: Selecciona la imagen del botón como inbu.png, lidera a la página de inicio.
+Clase periodos2: Utiliza la imagen tria.png, evidentemente, indica su destino a la pagina de tria.html.
+Clase periodos3: Imagen del botón predeterminada como la de jura.png, evidentemente, indica la redirección a jura.html
+Clase periodos4: Cambia la imagen del botón a creta.png, indicador de el frame creta.html.
+En los cuatro archivos de html, la id "INGEN" tiene el mismo uso y especificaciones que tiene en index.
+ 
